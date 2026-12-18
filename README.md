@@ -2,11 +2,11 @@
 
 OpenAlex collections of the deposits in Zenodo communities, updated by [zenodo-openalex-collection](https://github.com/rkrug/zenodo-openalex-collection).
 
-**Last successful run:** 2026-12-16 00:33 UTC (pipeline runtime 0.5 min)
+**Last successful run:** 2026-12-18 00:29 UTC (pipeline runtime 0.8 min)
 
 | Config | Zenodo community | Created | Check interval; recheck | Zenodo records (all versions) | Deposits with a version in range | Deposits first created in range | OpenAlex works | Last change on Zenodo | Collection | Access |
 |---|---|---|---|---:|---:|---:|---:|---|---|---|
-| ipbes | [ipbes](https://zenodo.org/communities/ipbes) | start – now | year; by month every month (last 2026-11-19) | 1039 | 572 | 572 | 568 | 2026-12-10 00:37: +2 / −0 deposits (+2 / −0 records) | [col_GG6iTenVqa](https://openalex.org/collections/col_GG6iTenVqa) | shared_by_link |
+| ipbes | [ipbes](https://zenodo.org/communities/ipbes) | start – now | year; by month every month (last 2026-11-19) | 1040 | 572 | 572 | 569 | 2026-12-18 00:29: +0 / −0 deposits (+1 / −0 records) | [col_GG6iTenVqa](https://openalex.org/collections/col_GG6iTenVqa) | shared_by_link |
 
 ## How it works
 
